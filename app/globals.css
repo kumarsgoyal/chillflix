@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --background: #181818;
+  --card: #1f1f1f;
+  --text: #ffffff;
+  --muted: #b3b3b3;
+}
+
+
+html,
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+
+body::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 20px;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  user-select: none;
+}
